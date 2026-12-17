@@ -18,7 +18,7 @@ python -m http.server
 ```
 
 Once the repo is on GitHub, the `pages` workflow publishes `web/` to GitHub Pages so
-anyone can use it at `https://<your-username>.github.io/rubiks-solver/`
+anyone can use it at `https://<sushmee-karthick>.github.io/rubiks-solver/`
 (turn it on once under **Settings > Pages > Source: GitHub Actions**).
 
 How to use it:
@@ -50,7 +50,7 @@ seconds the first time, then caches them in `~/.cache/rubiks_solver/`.
 ## Python install
 
 ```bash
-git clone https://github.com/<your-username>/rubiks-solver.git
+git clone https://github.com/<sushmee-karthick>/rubiks-solver.git
 cd rubiks-solver
 pip install -e .
 ```
